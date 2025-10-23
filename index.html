@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de macOS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="macos-container">
+        <div class="menu-bar">
+            <div class="menu-bar-left">
+                <div class="menu-item" id="apple-menu"><img src="images/MenuApple.png" alt="MenuApple"></div>
+                <div class="menu-item" id="finder-menu">Finder</div>
+                <div class="menu-item" id="file-menu">Arquivo</div>
+                <div class="menu-item" id="edit-menu">Editar</div>
+                <div class="menu-item" id="view-menu">Visualizar</div>
+                <div class="menu-item" id="go-menu">Ir</div>
+                <div class="menu-item" id="window-menu">Janela</div>
+                <div class="menu-item" id="help-menu">Ajuda</div>
+            </div>
+            <div class="menu-bar-right">
+                <div class="menu-item" id="current-time"></div>
+                <div class="menu-item" id="wifi-menu"><i class="fas fa-wifi"></i></div>
+                <div class="menu-item" id="battery-menu"><i class="fas fa-battery-three-quarters"></i></div>
+                <div class="menu-item" id="search-menu"><i class="fas fa-search"></i></div>
+                <div class="menu-item" id="control-center-menu"><i class="fas fa-cog"></i></div>
+                <div class="menu-item" id="notifications-menu"><i class="fas fa-bell"></i></div>
+            </div>
+        </div>
+
+        <div class="desktop" id="desktop">
+            <!-- Finder - usando 1(5) -->
+            <div class="desktop-icon" id="finder-icon">
+                <img src="/images/1(3).png" alt="Finder">
+                Finder
+            </div>
+
+            <!-- Notas - usando 1(3) -->
+            <div class="desktop-icon" id="notes-icon">
+                <img src="/images/1(5).png" alt="Notas">
+                Notas
+            </div>
+
+            <!-- Safari - usando 1(1) -->
+            <div class="desktop-icon" id="safari-icon">
+                <img src="/images/1(1).png" alt="Safari">
+                Safari
+            </div>
+
+            <!-- Calculadora - usando 1(4) -->
+            <div class="desktop-icon" id="calculator-icon">
+                <img src="/images/1(4).png" alt="Calculadora">
+                Calculadora
+            </div>
+
+            <!-- Lixeira - usando 1(2) -->
+            <div class="desktop-icon" id="trash-icon">
+                <img src="/images/1(2).png" alt="Lixeira">
+                Lixeira
+            </div>
+        </div>
+
+        <div class="dock">
+            <!-- Finder no Dock -->
+            <div class="dock-icon" id="dock-finder">
+                <img src="/images/1(3).png" alt="Finder">
+            </div>
+
+            <!-- Notas no Dock -->
+            <div class="dock-icon" id="dock-notes">
+                <img src="/images/1(5).png" alt="Notas">
+            </div>
+
+            <!-- Safari no Dock -->
+            <div class="dock-icon" id="dock-safari">
+                <img src="/images/1(1).png" alt="Safari">
+            </div>
+
+            <!-- Calculadora no Dock -->
+            <div class="dock-icon" id="dock-calculator">
+                <img src="/images/1(4).png" alt="Calculadora">
+            </div>
+
+            <!-- Launchpad no Dock -->
+            <!-- Launchpad no Dock -->
+            <div class="dock-icon" id="dock-launchpad">
+                <img src="/images/1(7).png" alt="Launchpad">
+            </div>
+
+            <!-- Mensagens no Dock -->
+            <!-- Mensagens no Dock -->
+            <div class="dock-icon">
+                <img src="/images/1(6).png" alt="Mensagens">
+            </div>
+
+            <!-- Fotos no Dock -->
+            <!-- Fotos no Dock -->
+            <div class="dock-icon">
+                <img src="/images/1(8).png" alt="Fotos">
+            </div>
+
+            <!-- Lixeira no Dock -->
+            <div class="dock-icon">
+                <img src="/images/1(2).png" alt="Lixeira">
+            </div>
+        </div>
+    </div>
+
+    <!-- Templates e Modals -->
+    <template id="window-template">
+        <div class="window" tabindex="0">
+            <div class="window-title-bar">
+                <div class="window-controls">
+                    <div class="control-btn close-btn"></div>
+                    <div class="control-btn minimize-btn"></div>
+                    <div class="control-btn maximize-btn"></div>
+                </div>
+                <div class="window-title">Título da Janela</div>
+            </div>
+            <div class="window-content"></div>
+        </div>
+    </template>
+
+    <div class="modal" id="message-box">
+        <div class="modal-content">
+            <p id="message-text"></p>
+            <button class="action-button" id="close-message-btn">OK</button>
+        </div>
+    </div>
+
+    <div class="context-menu" id="context-menu">
+        <div class="context-menu-item" id="context-open"><i class="fas fa-folder-open"></i> Abrir</div>
+        <div class="context-menu-item" id="context-get-info"><i class="fas fa-info-circle"></i> Obter Informações</div>
+        <div class="context-menu-item" id="context-move-to-trash"><i class="fas fa-trash"></i> Mover para a Lixeira
+        </div>
+    </div>
+
+    <div class="launchpad" id="launchpad">
+        <div class="launchpad-grid">
+            <!-- Apps serão adicionados dinamicamente -->
+        </div>
+    </div>
+    <div class="notification-center" id="notification-center">
+        <div class="notification-header">Notificações</div>
+        <div class="notification-content">
+            <div class="notification-item">Bem-vindo ao macOS Simulator!</div>
+            <div class="notification-item">Sistema inicializado com sucesso.</div>
+        </div>
+    </div>
+
+    <script src="script-new.js">
+
+    </script>
+</body>
+
+</html>
